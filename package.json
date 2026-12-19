@@ -13,7 +13,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "prepublishOnly": "yarn build"
+    "prepublishOnly": "pnpm run build"
   },
   "keywords": [
     "claude-code",
@@ -39,7 +39,8 @@
   },
   "homepage": "https://github.com/bumocc/codesw#readme",
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "pnpm": ">=10"
   },
   "dependencies": {
     "js-yaml": "^4.1.0",
